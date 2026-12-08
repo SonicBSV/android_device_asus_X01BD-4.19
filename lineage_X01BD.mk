@@ -17,6 +17,9 @@ $(call inherit-product, $(LOCAL_PATH)/device.mk)
 TARGET_EXCLUDES_AUDIOFX := true
 TARGET_DISABLE_MATLOG := true
 
+# FaceUnlock
+TARGET_FACE_UNLOCK_SUPPORTED := true
+
 # Device identifier. This must come after all inclusions.
 PRODUCT_NAME := lineage_X01BD
 PRODUCT_DEVICE := X01BD

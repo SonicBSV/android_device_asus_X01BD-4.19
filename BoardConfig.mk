@@ -19,6 +19,9 @@ TARGET_BOOTLOADER_BOARD_NAME := sdm660
 # HIDL
 DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/manifest.xml
 
+# DT2W
+TARGET_TAP_TO_WAKE_NODE := "/proc/tpd_gesture"
+
 # Kernel
 TARGET_KERNEL_CONFIG := vendor/asus/X01BD_defconfig
 #TARGET_KERNEL_CONFIG := vendor/debugfs.config
