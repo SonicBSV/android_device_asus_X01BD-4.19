@@ -18,8 +18,20 @@ $(call inherit-product, $(LOCAL_PATH)/device.mk)
 TARGET_EXCLUDES_AUDIOFX := true
 TARGET_DISABLE_MATLOG := true
 
-# FaceUnlock
+# Bootanimation Resolution
+TARGET_BOOT_ANIMATION_RES := 1080
+
+# AlphaDroid Build Type & Maintainer stuff
+ALPHA_MAINTAINER := SonicBSV
+
+# SOC
+PROCESSOR_MODEL := SDM660
+
+TARGET_ENABLE_BLUR := true
 TARGET_FACE_UNLOCK_SUPPORTED := true
+TARGET_USE_GOOGLE_TELEPHONY := false
+
+WITH_GAPPS := true
 
 # Device identifier. This must come after all inclusions.
 PRODUCT_NAME := lineage_X01BD
